@@ -1,12 +1,10 @@
-<img src="hero.svg" width="100%" alt="Anumesh: Python backends, real-time apps, small games" />
+<img src="hero.svg" width="100%" alt="Anumesh: a pixel fox in a fairytale scene" />
 
-<img src="stats.svg" width="100%" alt="5 public repos, on GitHub since 2024, mainly Python" />
+### Hi, I'm Anumesh 🦊
 
-> *I like building things people can actually play with.*
+I'm a student from Nepal who makes Python backends, real-time apps and small games.
 
-<img src="flow.svg" width="100%" alt="How I work: mine, craft, test, ship" />
-
-## Selected work
+## ✨ Projects
 
 <p>
 <a href="https://github.com/Anuumeshhh/imposter-game"><img src="imposter.svg" width="49%" alt="Imposter Game" /></a>
@@ -15,8 +13,6 @@
 <img src="secret.svg" width="49%" alt="Private JavaScript web games" />
 </p>
 
-## 🎒 Inventory
+## 🎒 Tech stack
 
 <img src="https://skillicons.dev/icons?i=python,js,html,fastapi,flask,sqlite,postgres,supabase,docker,git,postman,figma&perline=12" alt="Python, JavaScript, HTML, FastAPI, Flask, SQLite, PostgreSQL, Supabase, Docker, Git, Postman, Figma" />
-
-<img src="xp.svg" width="100%" alt="Experience bar filling up" />
